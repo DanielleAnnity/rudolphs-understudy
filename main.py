@@ -1,16 +1,16 @@
 """Names Santa's backup reindeer in one line.
 
-Rudolph's nose is red, so everyone stops. His stand-in is Amber.
+Rudolph got a song. His stand-in has a name that nothing rhymes with.
 Writes the line to /output/entry.txt (OUTPUT_DIR overrides the folder).
 """
 
 import os
 from pathlib import Path
 
-NAME = "Amber"
-LINE = f"Rudolph's out sick, so Santa's hitched up {NAME}, whose nose just makes everyone speed up."
-TAKEN = ("Bambi", "Dimmer", "Kevin", "Blinker", "Understudolph")  # names a reader has met before
-assert NAME not in TAKEN
+NAME = "Orange"
+LINE = f"Santa's backup reindeer is named {NAME}. They did try to write him a song."
+TAKEN = ("Donut", "Spare Tire", "Kevin", "Blinker", "Understudolph")  # names a reader has met before
+assert NAME not in TAKEN and "rhyme" not in LINE  # the reader finishes the joke
 
 
 def write_line(folder: Path) -> Path:
